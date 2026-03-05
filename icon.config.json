@@ -1,0 +1,9 @@
+
+{
+  "baseUrl": "https://icon.tiansc.top/api/fonts/",
+  "localPath": "public/",
+  "cssIcons": [],
+  "jsIcons": ["auth"],
+  "htmlPath": "index.html",
+  "assetBasePath": "./"
+}

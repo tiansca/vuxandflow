@@ -1,0 +1,48 @@
+@font-face {
+  font-family: "flow";
+  src: url('flow.eot?t=1765528585579'); /* IE9*/
+  src: url('flow.eot?t=1765528585579#iefix') format('embedded-opentype'), /* IE6-IE8 */
+  url("flow.woff2?t=1765528585579") format("woff2"),
+  url("flow.woff?t=1765528585579") format("woff"),
+  url('flow.ttf?t=1765528585579') format('truetype'), /* chrome, firefox, opera, Safari, Android, iOS 4.2+*/
+  url('flow.svg?t=1765528585579#flow') format('svg'); /* iOS 4.1- */
+}
+
+[class^="flow-"], [class*=" flow-"] {
+  font-family: 'flow' !important;
+  font-size:16px;
+  font-style:normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+
+.flow-home:before { content: "\ea0e"; }
+.flow-loading:before { content: "\ea02"; }
+.flow-search:before { content: "\ea12"; }
+.flow-share:before { content: "\ea01"; }
+.flow-add:before { content: "\ea01"; }
+.flow-cancel:before { content: "\ea03"; }
+.flow-chart-view:before { content: "\ea04"; }
+.flow-close:before { content: "\ea05"; }
+.flow-confirm:before { content: "\ea06"; }
+.flow-detail:before { content: "\ea07"; }
+.flow-edit:before { content: "\ea08"; }
+.flow-exit-full:before { content: "\ea09"; }
+.flow-flow:before { content: "\ea0a"; }
+.flow-full-screen:before { content: "\ea0b"; }
+.flow-full:before { content: "\ea0c"; }
+.flow-hidden:before { content: "\ea0d"; }
+.flow-line:before { content: "\ea0f"; }
+.flow-message:before { content: "\ea10"; }
+.flow-remove:before { content: "\ea11"; }
+.flow-settings:before { content: "\ea14"; }
+.flow-show:before { content: "\ea15"; }
+.flow-首页:before { content: "\ea13"; }
+.flow-setting:before { content: "\ea13"; }
+.flow-back:before { content: "\ea02"; }
+.flow-Settings:before { content: "\ea01"; }
+.flow-export:before { content: "\ea02"; }
+.flow-layout:before { content: "\ea03"; }
+.flow-navigation:before { content: "\ea04"; }
+.flow-to-center:before { content: "\ea05"; }
